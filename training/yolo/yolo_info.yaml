@@ -1,0 +1,5 @@
+train: yolo_train.txt
+val: yolo_val.txt
+
+nc: 1
+names: ["car"]

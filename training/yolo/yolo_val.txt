@@ -1,0 +1,2 @@
+./../../data/YOLO_train/02.jpg
+./../../data/YOLO_train/07.jpg

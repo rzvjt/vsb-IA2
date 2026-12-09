@@ -1,0 +1,8 @@
+./../../data/YOLO_train/01.jpg
+./../../data/YOLO_train/03.jpg
+./../../data/YOLO_train/04.jpg
+./../../data/YOLO_train/05.jpg
+./../../data/YOLO_train/06.jpg
+./../../data/YOLO_train/08.jpg
+./../../data/YOLO_train/09.jpg
+./../../data/YOLO_train/10.jpg
